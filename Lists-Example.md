@@ -1,3 +1,5 @@
+Below is an example of how to create a list of strings using heapguard.
+
 ```
 #include "heap.h"
 
